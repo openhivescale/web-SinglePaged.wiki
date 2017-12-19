@@ -48,8 +48,14 @@ Architecture : carte maitre basée sur ESP8266 (intégrant le wifi)
 Carte filles chargée de gérer GSM/Sigfox/Lora (demain la 5G?)
 Fonctionnalité Maitre-esclave
 
+Consultation des données sur les sites web openhivescale.org ou openhivemanager.org 
+
 Autonomie
+
+Alternative disponible : carte à base d'un linux embarqué d'OpenBeeLab (https://www.openbeelab.org/)
 
 **** Who are we?
 Photo de nous (un verre de vin à la main)
 de Bordeaux
+
+Contributeurs au projet OpenBeeLab
