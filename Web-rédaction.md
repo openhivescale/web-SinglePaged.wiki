@@ -29,6 +29,9 @@ la romaine, en illustration, sans le défilement des titres
 les titres qui défilaient, en 5 lignes en dessous
 
 Pourquoi mécanique?
+en plus ...
+liens AO
+Contradiction forte entre recherche de précision/stabilité long terme, et bas coût.
 rajouter un argument : électronique plus simple : pas d'étage analogique.
 
 Petite phrase : enjeu de l'intégration sous rucher, portée 100kg, contrepoids à limiter.
